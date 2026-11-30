@@ -14,6 +14,7 @@ import { posts as allPosts, BlogCategory, Post } from '@/lib/posts'
 const LISTED_SLUGS = new Set([
   'adventures-in-encryption-2026',
   'agentlens-first-try-accuracy',
+  'agentlens-calibrating-a-done-claim',
   'the-truncation-guard-stops-at-chat',
   'auditing-an-agents-memory',
   'tying-a-fact-to-the-work-that-produced-it',

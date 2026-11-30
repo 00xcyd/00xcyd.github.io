@@ -1,5 +1,26 @@
 [
   {
+    "id": "agentlens-calibrating-a-done-claim",
+    "slug": "agentlens-calibrating-a-done-claim",
+    "title": "agentlens: calibrating a done claim when there is no marker",
+    "date": "Nov 30, 2026",
+    "dateISO": "2026-11-30",
+    "category": "technical",
+    "url": "/blog/agentlens-calibrating-a-done-claim/",
+    "excerpt": "A detector that infers done claims without a marker passed on the easy task, then three failed runs on the 3B model showed exactly where the rule was guessing.",
+    "aiAssist": 100,
+    "tags": [
+      "python",
+      "testing",
+      "evaluation",
+      "llm-agents"
+    ],
+    "topics": [
+      "development"
+    ],
+    "readMinutes": 8
+  },
+  {
     "id": "rows-three-and-four-goal-anchor-and-bbot-parser",
     "slug": "rows-three-and-four-goal-anchor-and-bbot-parser",
     "title": "rows three and four: the goal anchor and the typed bbot parser",
