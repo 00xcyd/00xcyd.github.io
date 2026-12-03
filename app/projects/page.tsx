@@ -6,13 +6,13 @@ import {
   languages,
   github,
   totalStars,
-  syncLabel,
   isStale,
   syncAgeHours,
   upstream,
   plain,
 } from '@/lib/github'
 import { curatedProjects } from '@/lib/projects'
+import TimeAgo from '@/components/TimeAgo'
 
 export const metadata = {
   title: 'projects — 00xcyd',
@@ -26,7 +26,7 @@ export default function ProjectsPage() {
         <h1 className="text-2xl font-medium stagger-1">projects</h1>
         <span className="hud-label">
           {isStale && <span aria-hidden>⚠ </span>}
-          {syncLabel}
+          <TimeAgo iso={github.generatedAt} prefix="synced " />
         </span>
       </div>
 

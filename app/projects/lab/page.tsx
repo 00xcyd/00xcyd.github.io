@@ -2,6 +2,7 @@ import Link from 'next/link'
 import type { Metadata } from 'next'
 import PageCol from '@/components/PageCol'
 import LabPatch from '@/components/lab/LabPatch'
+import TimeAgo from '@/components/TimeAgo'
 import labSnapshot from '@/data/lab.json'
 import { TRACKER, STUDY, PROFICIENCY_STEPS, TrackerStatus, LabSnapshot } from '@/lib/lab'
 
@@ -29,6 +30,7 @@ export default function LabPage() {
   const ageH = snapshotAgeHours(snap.generatedAt)
   const stale = ageH > 24
   const cluster = snap.cluster
+  const carried = Boolean(cluster?.stale)
   const podsUp = cluster ? cluster.pods.filter(p => p.ready).length : 0
   const trackerDone = TRACKER.filter(t => t.status === 'done').length
 
@@ -45,16 +47,18 @@ export default function LabPage() {
         <div className="flex items-baseline justify-between mb-3">
           <h2 className="sec-label">live snapshot</h2>
           <span className="text-[10px] text-[var(--muted)]">
-            {stale && <span aria-hidden>⚠ </span>}
+            {(stale || carried) && <span aria-hidden>⚠ </span>}
             {snap.cluster || snap.docker
-              ? `probed ${snap.generatedAt.slice(0, 10)} (${Math.round(ageH)}h ago)`
+              ? <>snapshot {snap.generatedAt.slice(0, 10)} · <TimeAgo iso={snap.generatedAt} />{carried ? ' · cluster carried forward' : ''}</>
               : 'never probed'}
           </span>
         </div>
-        {stale && (
+        {(stale || carried) && (
           <p className="text-[11px] text-[var(--fg)] border border-[var(--hairline)] rounded-lg px-3 py-2 mb-3">
-            this snapshot is over a day old — the lab machine hasn&apos;t published a
-            fresher one. run <code>npm run sync:lab</code> where the lab lives.
+            {stale
+              ? 'this snapshot is over a day old — the lab machine hasn\'t published a fresher one.'
+              : 'the cluster figures were carried forward because the lab API did not answer at probe time; the timestamp marks the last successful snapshot.'}{' '}
+            run <code>npm run sync:lab</code> where the lab lives.
           </p>
         )}
 

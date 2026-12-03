@@ -12,8 +12,9 @@ import {
   FaSatelliteDish,
   FaBroadcastTower,
 } from 'react-icons/fa'
-import { repos, activity, timeAgo, languageColor, github, syncLabel, isStale, totalStars } from '@/lib/github'
+import { repos, activity, languageColor, github, isStale, totalStars } from '@/lib/github'
 import { posts } from '@/lib/posts'
+import TimeAgo from '@/components/TimeAgo'
 import AIRing from '@/components/blog/AIRing'
 import Hero from '@/components/hero/Hero'
 import PageCol from '@/components/PageCol'
@@ -160,7 +161,7 @@ export default function HomePage() {
                         {repo.language}
                       </span>
                     )}
-                    <span className="ml-auto text-[10px] text-[var(--muted)]">{timeAgo(repo.pushedAt)}</span>
+                    <span className="ml-auto text-[10px] text-[var(--muted)]"><TimeAgo iso={repo.pushedAt} /></span>
                   </div>
                   <p className="text-[13px] text-[var(--fg)] leading-relaxed">
                     {(repo.description || '').replace(/ — /g, ': ') || 'no description yet. read the code.'}
@@ -193,7 +194,7 @@ export default function HomePage() {
               <h2 className="sec-label">activity log</h2>
               <span className="text-[10px] text-[var(--muted)]">
                 {isStale && <span aria-hidden>⚠ </span>}
-                {syncLabel}
+                <TimeAgo iso={github.generatedAt} prefix="synced " />
               </span>
             </div>
             {isStale && (
@@ -219,7 +220,7 @@ export default function HomePage() {
                         <span className="block text-[11px] text-[var(--muted)] truncate">{item.detail}</span>
                       )}
                     </a>
-                    <span className="text-[10px] text-[var(--muted)]">{timeAgo(item.at)}</span>
+                    <span className="text-[10px] text-[var(--muted)]"><TimeAgo iso={item.at} /></span>
                   </li>
                 ))}
               </ul>

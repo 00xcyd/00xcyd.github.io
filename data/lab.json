@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-14T01:18:57.764Z",
+  "generatedAt": "2026-12-03T12:45:14.060Z",
   "cluster": {
     "context": "kind-lab",
     "version": "v1.37.0",
@@ -385,38 +385,24 @@
         "cpu": "357m",
         "mem": "2368Mi"
       }
-    ]
+    ],
+    "stale": true
   },
   "docker": [
     {
-      "name": "forgejo-tls-edge",
-      "status": "Up 34 minutes",
+      "name": "aspire-dashboard",
+      "status": "Up 28 seconds",
       "ports": ""
     },
     {
-      "name": "control-plane",
-      "status": "Up 34 minutes",
-      "ports": ""
-    },
-    {
-      "name": "nginx",
-      "status": "Up 34 minutes",
-      "ports": ""
-    },
-    {
-      "name": "api",
-      "status": "Up 34 minutes",
-      "ports": ""
-    },
-    {
-      "name": "postgres",
-      "status": "Up 34 minutes (healthy)",
+      "name": "journal-pg",
+      "status": "Up 3 minutes",
       "ports": ""
     }
   ],
   "services": {
     "forgejo": {
-      "up": true,
+      "up": false,
       "url": "https://forge.lab.local/"
     }
   },

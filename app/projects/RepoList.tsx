@@ -2,7 +2,8 @@
 
 import { useState } from 'react'
 import { FaGithub, FaLink, FaStar, FaCodeBranch } from 'react-icons/fa'
-import { timeAgo, languageColor, type GithubRepo } from '@/lib/github'
+import { languageColor, type GithubRepo } from '@/lib/github'
+import TimeAgo from '@/components/TimeAgo'
 
 interface Props {
   repos: GithubRepo[]
@@ -83,7 +84,7 @@ export default function RepoList({ repos, languages }: Props) {
                 ) : (
                   'repository'
                 )}
-                {' · '}updated {timeAgo(repo.pushedAt)}
+                {' · '}updated <TimeAgo iso={repo.pushedAt} />
               </p>
 
               <p className="text-[13px] text-[var(--fg)] leading-relaxed mb-4">
