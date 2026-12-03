@@ -49,7 +49,7 @@ export default function LabPage() {
           <span className="text-[10px] text-[var(--muted)]">
             {(stale || carried) && <span aria-hidden>⚠ </span>}
             {snap.cluster || snap.docker
-              ? <>snapshot {snap.generatedAt.slice(0, 10)} · <TimeAgo iso={snap.generatedAt} />{carried ? ' · cluster carried forward' : ''}</>
+              ? <>probe {snap.generatedAt.slice(0, 10)} · <TimeAgo iso={snap.generatedAt} />{carried ? ' · cluster carried forward' : ''}</>
               : 'never probed'}
           </span>
         </div>
@@ -57,7 +57,7 @@ export default function LabPage() {
           <p className="text-[11px] text-[var(--fg)] border border-[var(--hairline)] rounded-lg px-3 py-2 mb-3">
             {stale
               ? 'this snapshot is over a day old — the lab machine hasn\'t published a fresher one.'
-              : 'the cluster figures were carried forward because the lab API did not answer at probe time; the timestamp marks the last successful snapshot.'}{' '}
+              : 'the cluster figures were carried forward because the lab API did not answer at probe time; the time above is when this probe ran, not when the cluster was last read.'}{' '}
             run <code>npm run sync:lab</code> where the lab lives.
           </p>
         )}
