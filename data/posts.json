@@ -1,5 +1,29 @@
 [
   {
+    "id": "eighteen-linux-puzzles",
+    "slug": "eighteen-linux-puzzles",
+    "title": "Eighteen Linux puzzles and the Terraform module behind them",
+    "date": "Dec 4, 2026",
+    "dateISO": "2026-12-04",
+    "category": "technical",
+    "url": "/blog/eighteen-linux-puzzles/",
+    "excerpt": "The Learn to Cloud Linux CTF is 18 CLI challenges wrapped in a small AWS module. The flags were the easy part; the reusable lessons were the provisioning, the detective work, and the teardown.",
+    "aiAssist": 100,
+    "tags": [
+      "linux",
+      "terraform",
+      "aws",
+      "security",
+      "ctf"
+    ],
+    "topics": [
+      "cloud",
+      "security",
+      "learning"
+    ],
+    "readMinutes": 8
+  },
+  {
     "id": "agentlens-calibrating-a-done-claim",
     "slug": "agentlens-calibrating-a-done-claim",
     "title": "agentlens: calibrating a done claim when there is no marker",
