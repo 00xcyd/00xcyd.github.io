@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-03T13:01:38.311Z",
+  "generatedAt": "2026-12-04T14:27:56.885Z",
   "user": {
     "login": "00xcyd",
     "name": "00xcyd",
     "bio": "Building & automating the boring and sometimes clunky stuff, toying with home labs, looking into bug hunting, cloud native and tinkering greasy code.",
     "avatarUrl": "https://avatars.githubusercontent.com/u/183819322?v=4",
     "url": "https://github.com/00xcyd",
-    "publicRepos": 40,
-    "followers": 142
+    "publicRepos": 45,
+    "followers": 141
   },
   "pinned": [
     "footorrent",
@@ -33,7 +33,7 @@
         "torrent-client",
         "web-ui"
       ],
-      "stars": 2,
+      "stars": 3,
       "forks": 0,
       "pushedAt": "2026-11-10T05:25:30Z",
       "createdAt": "2025-05-19T14:31:02Z",
@@ -43,7 +43,7 @@
       "name": "txn-agent",
       "description": "Safety-first transaction layer for purchasing agents: deterministic policy gate, human approvals, idempotent checkout",
       "url": "https://github.com/00xcyd/txn-agent",
-      "homepage": "https://github.com/00xcyd/txn-agent/tree/main/docs",
+      "homepage": "https://00xcyd.github.io/txn-agent/",
       "language": "Python",
       "topics": [
         "agent-safety",
@@ -61,7 +61,7 @@
       ],
       "stars": 2,
       "forks": 0,
-      "pushedAt": "2026-11-10T04:54:22Z",
+      "pushedAt": "2026-12-04T13:33:48Z",
       "createdAt": "2026-10-05T02:33:54Z",
       "pinned": true
     },
@@ -88,23 +88,129 @@
     },
     {
       "name": "cportscan",
-      "description": "A minimal TCP port scanner written in C — raw sockets, connect timeouts, clean CLI. Learning project.",
+      "description": "A concurrent TCP port scanner in Rust: CLI + Axum/SQLx web UI, with the original C scanner kept for comparison.",
       "url": "https://github.com/00xcyd/cportscan",
       "homepage": "",
-      "language": "HTML",
+      "language": "Rust",
       "topics": [
+        "axum",
         "c",
         "cli",
         "networking",
         "port-scanner",
+        "rust",
         "security",
-        "sockets"
+        "sockets",
+        "sqlite",
+        "tokio"
       ],
       "stars": 0,
       "forks": 0,
-      "pushedAt": "2026-11-23T23:52:57Z",
+      "pushedAt": "2026-12-03T14:17:07Z",
       "createdAt": "2025-05-08T22:00:41Z",
       "pinned": true
+    },
+    {
+      "name": "phishlens",
+      "description": "Email header triage: claimed SPF/DKIM/DMARC, lookalike domains, defanged URLs.",
+      "url": "https://github.com/00xcyd/phishlens",
+      "homepage": "",
+      "language": "Python",
+      "topics": [
+        "dkim",
+        "dmarc",
+        "email-security",
+        "fastapi",
+        "phishing",
+        "python",
+        "spf"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-12-04T14:24:17Z",
+      "createdAt": "2026-12-04T14:15:09Z",
+      "pinned": false
+    },
+    {
+      "name": "sentinel",
+      "description": "Incident response case manager: timeline, runbook, evidence hashes, RBAC, audit.",
+      "url": "https://github.com/00xcyd/sentinel",
+      "homepage": "",
+      "language": "Python",
+      "topics": [
+        "blue-team",
+        "fastapi",
+        "incident-response",
+        "python",
+        "security",
+        "soc"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-12-04T14:24:15Z",
+      "createdAt": "2026-12-04T14:14:48Z",
+      "pinned": false
+    },
+    {
+      "name": "journal2",
+      "description": "Secure multi-user journal: sessions, ownership checks, IDOR regression tests, audit log.",
+      "url": "https://github.com/00xcyd/journal2",
+      "homepage": "",
+      "language": "Python",
+      "topics": [
+        "authentication",
+        "fastapi",
+        "idor",
+        "python",
+        "security",
+        "sqlalchemy"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-12-04T14:24:12Z",
+      "createdAt": "2026-12-04T14:14:27Z",
+      "pinned": false
+    },
+    {
+      "name": "posturelens",
+      "description": "Read-only AWS security posture dashboard: FastAPI, Postgres, Terraform, live-validated remediation.",
+      "url": "https://github.com/00xcyd/posturelens",
+      "homepage": "",
+      "language": "Python",
+      "topics": [
+        "aws",
+        "cloud-security",
+        "cspm",
+        "fastapi",
+        "python",
+        "security",
+        "terraform"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-12-04T14:24:09Z",
+      "createdAt": "2026-12-04T14:14:02Z",
+      "pinned": false
+    },
+    {
+      "name": "crosspost",
+      "description": "A small, local, queue-based cross-poster for X, Bluesky, LinkedIn, and Reddit.",
+      "url": "https://github.com/00xcyd/crosspost",
+      "homepage": "",
+      "language": "JavaScript",
+      "topics": [
+        "bluesky",
+        "crosspost",
+        "launchd",
+        "linkedin",
+        "nodejs",
+        "social-media"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-12-03T22:52:41Z",
+      "createdAt": "2026-12-03T22:51:29Z",
+      "pinned": false
     },
     {
       "name": "makefun-news-image-01",
@@ -277,116 +383,116 @@
   ],
   "activity": [
     {
+      "type": "PushEvent",
+      "repo": "00xcyd/phishlens",
+      "repoUrl": "https://github.com/00xcyd/phishlens",
+      "at": "2026-12-04T14:24:15Z",
+      "title": "pushed to 00xcyd/phishlens",
+      "detail": "Remove internal demo notes from public docs",
+      "url": "https://github.com/00xcyd/phishlens/commit/4e1301127bc128f3d5a3e40d81612b64b813394f"
+    },
+    {
+      "type": "PushEvent",
+      "repo": "00xcyd/sentinel",
+      "repoUrl": "https://github.com/00xcyd/sentinel",
+      "at": "2026-12-04T14:24:12Z",
+      "title": "pushed to 00xcyd/sentinel",
+      "detail": "Remove internal demo notes from public docs",
+      "url": "https://github.com/00xcyd/sentinel/commit/399e7939a3cf3b927c2a8139c76e5040fc6a2939"
+    },
+    {
+      "type": "PushEvent",
+      "repo": "00xcyd/journal2",
+      "repoUrl": "https://github.com/00xcyd/journal2",
+      "at": "2026-12-04T14:24:10Z",
+      "title": "pushed to 00xcyd/journal2",
+      "detail": "Remove internal demo notes from public docs",
+      "url": "https://github.com/00xcyd/journal2/commit/3948d3e9f3f39c8214476687ca3d93301e560d84"
+    },
+    {
+      "type": "PushEvent",
+      "repo": "00xcyd/posturelens",
+      "repoUrl": "https://github.com/00xcyd/posturelens",
+      "at": "2026-12-04T14:24:05Z",
+      "title": "pushed to 00xcyd/posturelens",
+      "detail": "Remove internal demo/planning notes and add inline demo preview",
+      "url": "https://github.com/00xcyd/posturelens/commit/101314a0380fe8bc6b045c673ba5d864fe59550a"
+    },
+    {
       "type": "PullRequestEvent",
-      "repo": "00xcyd/journal-starter",
-      "repoUrl": "https://github.com/00xcyd/journal-starter",
-      "at": "2026-12-03T12:55:28Z",
-      "title": "merged pull request #12 in 00xcyd/journal-starter",
+      "repo": "HKUDS/DeepTutor",
+      "repoUrl": "https://github.com/HKUDS/DeepTutor",
+      "at": "2026-12-04T13:53:51Z",
+      "title": "merged pull request #2757 in HKUDS/DeepTutor",
       "detail": "",
-      "url": "https://github.com/00xcyd/journal-starter"
+      "url": "https://github.com/HKUDS/DeepTutor"
+    },
+    {
+      "type": "PushEvent",
+      "repo": "00xcyd/posturelens",
+      "repoUrl": "https://github.com/00xcyd/posturelens",
+      "at": "2026-12-04T13:48:05Z",
+      "title": "pushed to 00xcyd/posturelens",
+      "detail": "Add 29-second demo walkthrough to README",
+      "url": "https://github.com/00xcyd/posturelens/commit/667a521a5316d41290508fc16fbb3aaa96dde42e"
+    },
+    {
+      "type": "PushEvent",
+      "repo": "00xcyd/phishlens",
+      "repoUrl": "https://github.com/00xcyd/phishlens",
+      "at": "2026-12-04T13:44:45Z",
+      "title": "pushed to 00xcyd/phishlens",
+      "detail": "Add PhishLens email header analyzer with claimed auth results and safe URL handling",
+      "url": "https://github.com/00xcyd/phishlens/commit/31066adc3dc26a19cdde604cc6ad1a335d3acea1"
+    },
+    {
+      "type": "PushEvent",
+      "repo": "00xcyd/sentinel",
+      "repoUrl": "https://github.com/00xcyd/sentinel",
+      "at": "2026-12-04T13:39:49Z",
+      "title": "pushed to 00xcyd/sentinel",
+      "detail": "Add Sentinel incident response case manager with RBAC and evidence hashing",
+      "url": "https://github.com/00xcyd/sentinel/commit/4ac7a94cfc16b6d2e54f1e588e98e3ae31eb14c1"
+    },
+    {
+      "type": "PushEvent",
+      "repo": "00xcyd/txn-agent",
+      "repoUrl": "https://github.com/00xcyd/txn-agent",
+      "at": "2026-12-04T13:33:17Z",
+      "title": "pushed to 00xcyd/txn-agent",
+      "detail": "Probe health through the deployed base path",
+      "url": "https://github.com/00xcyd/txn-agent/commit/dec6947b83f6416d0fbdbcc3ec028c19c8d14778"
+    },
+    {
+      "type": "PullRequestEvent",
+      "repo": "00xcyd/txn-agent",
+      "repoUrl": "https://github.com/00xcyd/txn-agent",
+      "at": "2026-12-04T13:29:13Z",
+      "title": "merged pull request #2 in 00xcyd/txn-agent",
+      "detail": "",
+      "url": "https://github.com/00xcyd/txn-agent"
+    },
+    {
+      "type": "PushEvent",
+      "repo": "00xcyd/journal2",
+      "repoUrl": "https://github.com/00xcyd/journal2",
+      "at": "2026-12-04T13:12:00Z",
+      "title": "pushed to 00xcyd/journal2",
+      "detail": "Add Journal 2.0 secure multi-user app with IDOR tests",
+      "url": "https://github.com/00xcyd/journal2/commit/468590f79186637dc1efbd8bdc6b30520b1fdac3"
     },
     {
       "type": "IssueCommentEvent",
       "repo": "kubernetes-sigs/kubespray",
       "repoUrl": "https://github.com/kubernetes-sigs/kubespray",
-      "at": "2026-12-03T10:35:05Z",
+      "at": "2026-12-04T10:41:12Z",
       "title": "commented on #13806 in kubernetes-sigs/kubespray",
       "detail": "etcd: drop empty SAN entries from the cert config",
-      "url": "https://github.com/kubernetes-sigs/kubespray/pull/13806#issuecomment-7375450030"
-    },
-    {
-      "type": "IssueCommentEvent",
-      "repo": "BaaRai/ARTEX",
-      "repoUrl": "https://github.com/BaaRai/ARTEX",
-      "at": "2026-12-03T02:59:17Z",
-      "title": "commented on #821 in BaaRai/ARTEX",
-      "detail": "sandbox: enforce task and global block rules on egress",
-      "url": "https://github.com/BaaRai/ARTEX/pull/821#issuecomment-7366075041"
-    },
-    {
-      "type": "PushEvent",
-      "repo": "00xcyd/journal-starter",
-      "repoUrl": "https://github.com/00xcyd/journal-starter",
-      "at": "2026-12-03T01:48:14Z",
-      "title": "pushed to 00xcyd/journal-starter",
-      "detail": "main",
-      "url": "https://github.com/00xcyd/journal-starter/commits"
-    },
-    {
-      "type": "IssueCommentEvent",
-      "repo": "BaaRai/ARTEX",
-      "repoUrl": "https://github.com/BaaRai/ARTEX",
-      "at": "2026-12-03T00:33:28Z",
-      "title": "commented on #821 in BaaRai/ARTEX",
-      "detail": "sandbox: enforce task and global block rules on egress",
-      "url": "https://github.com/BaaRai/ARTEX/pull/821#issuecomment-7363327694"
-    },
-    {
-      "type": "PullRequestEvent",
-      "repo": "BaaRai/ARTEX",
-      "repoUrl": "https://github.com/BaaRai/ARTEX",
-      "at": "2026-12-02T22:34:45Z",
-      "title": "merged pull request #798 in BaaRai/ARTEX",
-      "detail": "",
-      "url": "https://github.com/BaaRai/ARTEX"
-    },
-    {
-      "type": "IssueCommentEvent",
-      "repo": "BaaRai/ARTEX",
-      "repoUrl": "https://github.com/BaaRai/ARTEX",
-      "at": "2026-12-02T21:15:40Z",
-      "title": "commented on #798 in BaaRai/ARTEX",
-      "detail": "sandbox: make the runner Docker socket configurable (rootless Podman, #742)",
-      "url": "https://github.com/BaaRai/ARTEX/pull/798#issuecomment-7359025671"
-    },
-    {
-      "type": "CreateEvent",
-      "repo": "00xcyd/kubespray",
-      "repoUrl": "https://github.com/00xcyd/kubespray",
-      "at": "2026-12-02T08:37:20Z",
-      "title": "created branch fix/etcd-empty-sans in 00xcyd/kubespray",
-      "detail": "",
-      "url": "https://github.com/00xcyd/kubespray"
-    },
-    {
-      "type": "PushEvent",
-      "repo": "00xcyd/ARTEX",
-      "repoUrl": "https://github.com/00xcyd/ARTEX",
-      "at": "2026-12-02T07:41:35Z",
-      "title": "pushed to 00xcyd/ARTEX",
-      "detail": "sandbox/artexpot-artifact-regression",
-      "url": "https://github.com/00xcyd/ARTEX/commits"
-    },
-    {
-      "type": "CreateEvent",
-      "repo": "00xcyd/ARTEX",
-      "repoUrl": "https://github.com/00xcyd/ARTEX",
-      "at": "2026-12-02T06:24:04Z",
-      "title": "created branch sandbox/artexpot-artifact-regression in 00xcyd/ARTEX",
-      "detail": "",
-      "url": "https://github.com/00xcyd/ARTEX"
-    },
-    {
-      "type": "PushEvent",
-      "repo": "00xcyd/makefun-news-image-01",
-      "repoUrl": "https://github.com/00xcyd/makefun-news-image-01",
-      "at": "2026-11-26T19:35:21Z",
-      "title": "pushed to 00xcyd/makefun-news-image-01",
-      "detail": "The World, 25 November 2026: six-story news poster, drawn in code",
-      "url": "https://github.com/00xcyd/makefun-news-image-01/commit/95b1604bed0c260471a2c8bb91659c3b891beb57"
-    },
-    {
-      "type": "PushEvent",
-      "repo": "00xcyd/makefun-oneliners",
-      "repoUrl": "https://github.com/00xcyd/makefun-oneliners",
-      "at": "2026-11-26T13:05:52Z",
-      "title": "pushed to 00xcyd/makefun-oneliners",
-      "detail": "entry: u-irvan-motion-rate-my-human-the-one-line-review-2bdfd209",
-      "url": "https://github.com/00xcyd/makefun-oneliners/commit/2c89116112a2b0dd356079c503cc73ea8fcf0d2c"
+      "url": "https://github.com/kubernetes-sigs/kubespray/pull/13806#issuecomment-7409056725"
     }
   ],
   "upstream": {
-    "reviewed": "2026-12-03",
+    "reviewed": "2026-12-04",
     "curated": [
       {
         "repo": "BaaRai/ARTEX",
@@ -434,7 +540,7 @@
         "url": "https://github.com/HKUDS/DeepTutor/pull/2757",
         "report": "tool calls cut off by the output cap were still dispatched in the non-chat loops, and the explorer never captured `finish_reason` at all",
         "outcome": "one choke-point guard plus the missing capture, 22/22 CI green",
-        "status": "open"
+        "status": "merged"
       },
       {
         "repo": "HKUDS/DeepTutor",
@@ -463,17 +569,17 @@
     ],
     "discovered": [
       {
-        "repo": "BaaRai/ARTEX",
-        "number": 821,
-        "url": "https://github.com/BaaRai/ARTEX/pull/821",
-        "title": "sandbox: enforce task and global block rules on egress",
-        "status": "open"
-      },
-      {
         "repo": "kubernetes-sigs/kubespray",
         "number": 13806,
         "url": "https://github.com/kubernetes-sigs/kubespray/pull/13806",
         "title": "etcd: drop empty SAN entries from the cert config",
+        "status": "open"
+      },
+      {
+        "repo": "BaaRai/ARTEX",
+        "number": 821,
+        "url": "https://github.com/BaaRai/ARTEX/pull/821",
+        "title": "sandbox: enforce task and global block rules on egress",
         "status": "open"
       },
       {
